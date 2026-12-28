@@ -109,6 +109,7 @@ flowchart TD
 | Project | Highlight | Stack |
 |---------|-----------|-------|
 | **[StockSook](https://stocksook.pixelranklab.com/)** 🔗 | ERP + POS ขนาดเล็กสำหรับร้าน SME เข้าใช้ผ่าน LINE Mini App | `Turborepo` `Next.js 15` `Hono` `PostgreSQL` `LINE LIFF` |
+| **[เทียบกัน (tiebgun)](https://tiebgun.com/)** 🔗 | เว็บเปรียบเทียบสองอย่างในหน้าเดียวแบบ Programmatic SEO · 1,066 หน้าเทียบใน 40 หมวดจากข้อมูลที่มีแหล่งที่มา · SSR + edge cache | `Astro 7` `Cloudflare Workers` `D1` `R2` `Tailwind CSS 4` `Vitest` `Playwright` |
 | **[Pixel Lumen ERP](https://lumen.pixelranklab.com/)** 🔗 | SaaS ERP หลายผู้เช่า ขายเป็นโมดูล · แยกข้อมูลแต่ละบริษัทด้วย PostgreSQL RLS ระดับฐานข้อมูล · Go binary เดียวสลับบทบาท http/worker/migrate · Public API /v1 (API key + Idempotency) · generate OpenAPI เป็น TS client | `Go` `River` `PostgreSQL 16` `sqlc` `Next.js 15` `OpenAPI` `Astro` `Playwright` |
 | **[Clinic ERP](https://app.clinic.erp.pixelranklab.com/)** 🔗 | ระบบบริหารคลินิกความงามแบบตั้งค่าเองได้ · แอปลูกค้าบน LINE · ฐานแยกต่อคลินิก · privacy-by-design | `Hono 4` `Drizzle` `PostgreSQL 17` `Next.js 15` `LINE LIFF` |
 | **[MeawSook](https://meawsook.com/)** 🔗 | แมวหาย + บริจาคอาหารที่ตรวจสอบย้อนหลังได้ · AI จับคู่ใบหน้าแมวด้วย Vector Search | `Voyage MM-3` `pgvector` `LINE LIFF` |

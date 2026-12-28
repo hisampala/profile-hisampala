@@ -56,6 +56,7 @@
 |---------|----------------|
 | 🐱 **[MeawSook](https://meawsook.com/)** | AI จับคู่ใบหน้าแมวหายด้วย Vector Search + บริจาคอาหารโปร่งใส 100% |
 | 📦 **[StockSook](https://stocksook.pixelranklab.com/)** | SaaS ERP + POS สำหรับ SME ไทย ผ่าน LINE Mini App |
+| ⚖️ **[เทียบกัน (tiebgun)](https://tiebgun.com/)** | เว็บเปรียบเทียบแบบ Programmatic SEO · 1,066 หน้าเทียบ · Astro + Cloudflare Workers + D1 |
 | 🧩 **[Pixel Lumen ERP](https://lumen.pixelranklab.com/)** | SaaS ERP หลายผู้เช่า ขายเป็นโมดูล · Go + Next.js · tenant isolation ด้วย PostgreSQL RLS |
 | 🏥 **[Clinic ERP](https://app.clinic.erp.pixelranklab.com/)** | Config-driven Clinic ERP · LINE LIFF · Per-clinic DB · Field encryption |
 | 🚚 **[MoveSook](https://movesook.com/)** | Marketplace เรียกคนขับขนย้าย On-demand · type-safe RPC |
